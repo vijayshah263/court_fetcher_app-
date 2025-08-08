@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🔍 Faridabad Court Case Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Faridabad District Court - Case Search</h1>
+        <form action="/result" method="POST">
+            <label for="case_type">Case Type:</label>
+            <input type="text" name="case_type" id="case_type" placeholder="e.g. CS" required>
+
+            <label for="case_number">Case Number:</label>
+            <input type="text" name="case_number" id="case_number" placeholder="e.g. 1234" required>
+
+            <label for="filing_year">Filing Year:</label>
+            <input type="text" name="filing_year" id="filing_year" placeholder="e.g. 2022" required>
+
+            <button type="submit">Search 🔍</button>
+        </form>
+        <br>
+        <a href="/logs" class="log-link">📄 View Logs</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Court Data Fetcher</title>
+</head>
+<body>
+    <h2>Court Case Lookup</h2>
+    <form action="/result" method="post">
+        <label for="case_type">Case Type:</label>
+        <select name="case_type" required>
+            <option value="C">Civil</option>
+            <option value="CR">Criminal</option>
+            <option value="WP">Writ Petition</option>
+            <option value="FA">First Appeal</option>
+        </select>
+        <br><br>
+
+        <label for="case_number">Case Number:</label>
+        <input type="text" name="case_number" required>
+        <br><br>
+
+        <label for="filing_year">Filing Year:</label>
+        <input type="text" name="filing_year" required>
+        <br><br>
+
+        <input type="submit" value="Search Case">
+    </form>
+</body>
+</html>

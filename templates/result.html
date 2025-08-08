@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Case Result</title>
+</head>
+<body>
+    <h2>📄 Case Result</h2>
+
+    {% if case_data %}
+        <ul>
+        {% for key, value in case_data.items() %}
+            <li><strong>{{ key }}:</strong> {{ value }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>❌ ❌ Case not found or court site down.</p>
+    {% endif %}
+
+    <a href="/">🔙 Back to Search</a> | <a href="/logs">📄 View Logs</a>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>📜 Query Logs</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>📜 Query Logs</h1>
+
+        <table>
+            <tr>
+                <th>Case Type</th>
+                <th>Case No</th>
+                <th>Year</th>
+                <th>Timestamp</th>
+                <th>Raw Response (Truncated)</th>
+            </tr>
+            {% for log in logs %}
+                <tr>
+                    <td>{{ log[1] }}</td>
+                    <td>{{ log[2] }}</td>
+                    <td>{{ log[3] }}</td>
+                    <td>{{ log[4] }}</td>
+                    <td>{{ log[5][:100] }}...</td>
+                </tr>
+            {% endfor %}
+        </table>
+
+        <br>
+        <a href="/" class="back-link">🔙 Back to Search</a>
+    </div>
+</body>
+</html>
